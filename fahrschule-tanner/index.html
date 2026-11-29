@@ -405,6 +405,11 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
 .flogo::after,.flogo::before{left:50%;top:0;height:100%;width:min(100%,420px);transform:translateX(-50%);-webkit-mask:url(img/logo-nav.png) center/contain no-repeat;mask:url(img/logo-nav.png) center/contain no-repeat}
 .logo img,.flogo img{filter:contrast(1.12) saturate(1.1)}
 @media(prefers-reduced-motion:reduce){.hero .pic::before,.hero .pic::after,.logo::before,.logo::after,.flogo::before,.flogo::after{animation:none;opacity:0}}
+/* Aktions-Kasten CHF 345: dezent kupfern, sanftes Pulsieren */
+@keyframes pulseHot{0%,100%{box-shadow:0 0 0 0 rgba(212,153,112,0),inset 0 0 0 rgba(235,184,144,0);border-color:rgba(235,184,144,.55)}50%{box-shadow:0 0 26px 2px rgba(212,153,112,.35),inset 0 0 22px rgba(235,184,144,.12);border-color:rgba(235,184,144,1)}}
+.stat.hot{background:linear-gradient(160deg,rgba(235,184,144,.22),rgba(180,116,63,.08));border-color:rgba(235,184,144,.8);animation:pulseHot 2.6s ease-in-out infinite}
+.stat.hot span{color:#ebb890}
+@media(prefers-reduced-motion:reduce){.stat.hot{animation:none}}
 </style>
 </head>
 <body>
@@ -479,7 +484,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
     <p class="lead fade">Du kennst die Kosten im Voraus. Bezahlen kannst du bequem per TWINT.</p>
     <div class="stats">
       <div class="stat fade"><b>CHF 87</b><span>pro Einzelfahrlektion (45 Minuten) in Uzwil und Umgebung</span></div>
-      <div class="stat fade"><b>CHF 345</b><span>Aktion: die ersten 5 Fahrlektionen, statt CHF 435</span></div>
+      <div class="stat hot fade"><b>CHF 345</b><span>Aktion: die ersten 5 Fahrlektionen, statt CHF 435</span></div>
       <div class="stat fade"><b>CHF 139</b><span>für den ganzen VKU, <span data-vku="long">21. + 22. Dezember 2026</span></span></div>
     </div>
   </div>
