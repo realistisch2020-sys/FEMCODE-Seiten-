@@ -233,6 +233,21 @@ dialog{max-height:86svh;overflow:auto}
 dialog h3{font-size:20px;margin:20px 0 6px;letter-spacing:0}
 dialog ul{margin:0 0 14px 20px;font-size:16px}
 
+/* Bewertungen */
+.rev h2{margin-bottom:46px}
+.revgrid{display:grid;gap:22px}
+.score,.praise{border:1.5px solid rgba(235,184,144,.45);border-radius:24px;padding:clamp(26px,4vw,44px);background:linear-gradient(160deg,rgba(235,184,144,.12),rgba(235,184,144,.02))}
+.stars{display:flex;gap:6px;margin-bottom:12px}
+.stars svg{width:30px;height:30px;fill:#ebb890}
+.score .num{font-family:var(--head);font-weight:500;font-size:clamp(80px,14vw,140px);line-height:.95;letter-spacing:-.04em;background:linear-gradient(135deg,#ebb890,#d49970);-webkit-background-clip:text;background-clip:text;color:transparent}
+.score .num small{font-size:.28em;letter-spacing:0;font-weight:400;color:#fff;-webkit-text-fill-color:#fff}
+.score p{margin:14px 0 26px;font-size:17px;opacity:.9}
+.praise h3{margin-bottom:20px}
+.praise ul{list-style:none;display:grid;gap:12px}
+.praise li{border:1.5px solid rgba(235,184,144,.45);border-radius:99px;padding:12px 20px;font-size:17px}
+.praise .srcnote{margin-top:24px}
+@media(min-width:900px){.revgrid{grid-template-columns:1fr 1fr}}
+
 /* Absagebedingungen */
 .terms{margin-top:40px;max-width:880px}
 .terms h3{margin-bottom:16px}
@@ -397,6 +412,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
     <a href="#angebote">Angebote <svg class="arr"><use href="#arrow"/></svg></a>
     <a href="#weg">Weg zum Fahrausweis <svg class="arr"><use href="#arrow"/></svg></a>
     <a href="#peter">Peter Tanner <svg class="arr"><use href="#arrow"/></svg></a>
+    <a href="#bewertungen">Bewertungen <svg class="arr"><use href="#arrow"/></svg></a>
     <a href="#motorrad">Motorrad-Kalender <svg class="arr"><use href="#arrow"/></svg></a>
     <a href="#vku">VKU <svg class="arr"><use href="#arrow"/></svg></a>
     <a href="#preise">Preise <svg class="arr"><use href="#arrow"/></svg></a>
@@ -505,6 +521,31 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
         <div class="card fade"><b>01</b><h3>Direkt</h3><p>Klare Ansagen</p></div>
         <div class="card fade"><b>02</b><h3>Entspannt</h3><p>Ruhige Begleitung</p></div>
         <div class="card fade"><b>03</b><h3>Modern</h3><p>Auto, VKU und Motorrad</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEWERTUNGEN -->
+<section class="dark sec rev" id="bewertungen">
+  <div class="in">
+    <h2 class="fade">Das sagen<br>Fahrschüler</h2>
+    <div class="revgrid">
+      <div class="score fade">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.2 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.2 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.2 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.2 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.2 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
+        <div class="num">5 <small>von 5</small></div>
+        <p>Durchschnitt aus über 25 Bewertungen auf fahrlehrervergleich.ch</p>
+        <a class="btn pri" href="https://www.fahrlehrervergleich.ch/fahrschule-Fahrschule-Tanner-Algetshausen-fahrschule-8655.htm" target="_blank" rel="noopener">Alle Bewertungen lesen <svg class="arr"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="praise fade">
+        <h3>Das loben Fahrschüler besonders</h3>
+        <ul>
+          <li>Viel Geduld</li>
+          <li>Humor und gute Stimmung im Auto</li>
+          <li>Sichere Vorbereitung auf die Prüfung</li>
+          <li>Faire Preise ohne Überraschungen</li>
+        </ul>
+        <p class="srcnote">Zusammengefasst aus den Bewertungen im Schweizer Fahrlehrervergleich. Bewertungen geben die Meinung einzelner Fahrschüler wieder.</p>
       </div>
     </div>
   </div>
