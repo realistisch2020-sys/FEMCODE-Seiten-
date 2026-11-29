@@ -43,7 +43,7 @@ p{max-width:34em}
 /* Header */
 header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);pointer-events:none}
 header>*{pointer-events:auto}
-.logo img{height:34px;width:auto;border-radius:8px;background:rgba(10,13,16,.9);padding:8px 12px;box-sizing:content-box}
+.logo img{height:38px;width:auto;display:block;filter:drop-shadow(0 2px 10px rgba(0,0,0,.6))}
 .hnav{display:flex;align-items:center;gap:14px}
 .hwa{font-family:var(--head);font-size:15px;background:#25D366;color:#0a0d10;padding:10px 16px;border-radius:7px;font-weight:500}
 .burger{width:44px;height:36px;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:9px;mix-blend-mode:difference}
@@ -300,7 +300,7 @@ footer.panel{display:flex;flex-direction:column;justify-content:center;backgroun
 .fgrid a:hover{color:var(--gold-d)}
 .fgrid .r{justify-self:end;text-align:right}
 .flogo{text-align:center}
-.flogo img{height:clamp(56px,10vw,92px);width:auto;margin:0 auto;border-radius:12px;background:#0a0d10;padding:22px 30px;box-sizing:content-box}
+.flogo img{height:clamp(56px,10vw,92px);width:auto;margin:0 auto;display:block}
 .copy{text-align:center;font-family:var(--head);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;margin-top:44px;line-height:2.2}
 
 dialog{background:var(--sand);color:var(--ink);border:0;border-radius:12px;max-width:560px;padding:34px;margin:auto}
@@ -382,7 +382,6 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
 .bring li{border-color:rgba(235,184,144,.45)}
 .vlabel{color:var(--gold-l)}
 .panel{border-radius:40px 40px 0 0}
-.flogo img{border:1px solid rgba(235,184,144,.3)}
 .drive blockquote{font-weight:400}
 
 #reservieren h2{margin-bottom:40px}
