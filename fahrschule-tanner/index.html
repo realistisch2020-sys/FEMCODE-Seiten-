@@ -34,7 +34,7 @@ p{max-width:34em}
 /* Header */
 header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);pointer-events:none}
 header>*{pointer-events:auto}
-.logo img{height:46px;width:auto;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.logo img{height:34px;width:auto;border-radius:8px;background:rgba(10,13,16,.9);padding:8px 12px;box-sizing:content-box}
 .hnav{display:flex;align-items:center;gap:14px}
 .hwa{font-family:var(--head);font-size:15px;background:#25D366;color:#0a0d10;padding:10px 16px;border-radius:7px;font-weight:500}
 .burger{width:44px;height:36px;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:9px;mix-blend-mode:difference}
@@ -74,7 +74,7 @@ h2::before{content:"";display:block;width:58px;height:1.5px;background:var(--gol
 
 /* Hero */
 .hero{display:grid;grid-template-rows:58svh 1fr;min-height:100svh}
-.hero .pic{background:#0a0d10 url(img/logo-hero.jpg) center/contain no-repeat;animation:unblur 1.6s ease both}
+.hero .pic{background:#0a0d10 url(img/logo.png) center/min(84%,760px) no-repeat;animation:unblur 1.6s ease both}
 @keyframes unblur{from{filter:blur(18px);transform:scale(1.06)}to{filter:none;transform:none}}
 .hero .txt{padding:34px var(--pad) 40px;background:var(--sand)}
 .hero h1{margin-bottom:28px}
@@ -196,7 +196,7 @@ footer.panel{display:flex;flex-direction:column;justify-content:center;backgroun
 .fgrid a:hover{color:var(--gold-d)}
 .fgrid .r{justify-self:end;text-align:right}
 .flogo{text-align:center}
-.flogo img{height:clamp(70px,14vw,120px);width:auto;margin:0 auto;border-radius:8px}
+.flogo img{height:clamp(56px,10vw,92px);width:auto;margin:0 auto;border-radius:12px;background:#0a0d10;padding:22px 30px;box-sizing:content-box}
 .copy{text-align:center;font-family:var(--head);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;margin-top:44px;line-height:2.2}
 
 dialog{background:var(--sand);color:var(--ink);border:0;border-radius:12px;max-width:560px;padding:34px;margin:auto}
@@ -225,7 +225,7 @@ dialog p{margin-bottom:14px;font-size:16px}
 </svg>
 
 <header id="top">
-  <a href="#start" class="logo" aria-label="Fahrschule Tanner, Startseite"><img src="img/logo-nav.jpg" alt="Fahrschule Tanner"></a>
+  <a href="#start" class="logo" aria-label="Fahrschule Tanner, Startseite"><img src="img/logo-nav.png" alt="Fahrschule Tanner"></a>
   <div class="hnav">
     <a class="hwa" href="https://wa.me/41786594545" target="_blank" rel="noopener">WhatsApp</a>
     <button class="burger" id="open" aria-label="Menü öffnen"><i></i><i></i></button>
@@ -451,7 +451,7 @@ dialog p{margin-bottom:14px;font-size:16px}
       <a href="#" data-dlg="impressum">Impressum <svg class="arr"><use href="#arrow"/></svg></a>
       <a class="r" href="#" data-dlg="datenschutz">Datenschutz <svg class="arr"><use href="#arrow"/></svg></a>
     </div>
-    <div class="flogo"><img src="img/logo-nav.jpg" alt="Fahrschule Tanner"></div>
+    <div class="flogo"><img src="img/logo-nav.png" alt="Fahrschule Tanner"></div>
     <div class="copy">© 2026 Fahrschule Tanner · Uzwil und Umgebung</div>
   </div>
 </footer>
