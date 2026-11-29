@@ -356,6 +356,10 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
 .sticker:hover{transform:rotate(2deg) scale(1.05)}
 .sticker small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
 .sticker b{font-weight:500;font-size:20px}
+@keyframes wob{0%,100%{transform:rotate(7deg) scale(1)}50%{transform:rotate(-3deg) scale(1.07)}}
+.sticker{animation:wob 3.2s ease-in-out infinite}
+.sticker:hover{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.sticker{animation:none}}
 @media(min-width:900px){.sticker{top:96px;right:7vw;padding:16px 22px}.sticker b{font-size:26px}}
 
 /* Karten */
@@ -431,7 +435,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
 
 <!-- HERO -->
 <section class="hero">
-  <div class="pic" role="img" aria-label="Logo der Fahrschule Tanner"><a class="sticker" href="#vku"><small>Neu</small><b>VKU 21. + 22.12.</b></a><div class="marq" aria-hidden="true"><div><span>Fahrstunden</span><span>VKU</span><span>Motorradgrundkurs</span><span>Uzwil und Umgebung</span><span>Fahrstunden</span><span>VKU</span><span>Motorradgrundkurs</span><span>Uzwil und Umgebung</span><span>Fahrstunden</span><span>VKU</span><span>Motorradgrundkurs</span><span>Uzwil und Umgebung</span><span>Fahrstunden</span><span>VKU</span><span>Motorradgrundkurs</span><span>Uzwil und Umgebung</span></div></div></div>
+  <div class="pic" role="img" aria-label="Logo der Fahrschule Tanner"><a class="sticker" id="vkuSticker" href="#vku"><small>Nächster VKU</small><b><span data-vku="short">21. + 22.12.</span></b></a><div class="marq" aria-hidden="true"><div><span>Fahrstunden</span><span>VKU</span><span>Motorradgrundkurs</span><span>Uzwil und Umgebung</span><span>Fahrstunden</span><span>VKU</span><span>Motorradgrundkurs</span><span>Uzwil und Umgebung</span><span>Fahrstunden</span><span>VKU</span><span>Motorradgrundkurs</span><span>Uzwil und Umgebung</span><span>Fahrstunden</span><span>VKU</span><span>Motorradgrundkurs</span><span>Uzwil und Umgebung</span></div></div></div>
   <div class="txt">
     <h1>Dein Ausweis<br><span class="o">Dein Tempo</span></h1>
     <div class="row">
@@ -463,7 +467,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
     <div class="stats">
       <div class="stat fade"><b>CHF 87</b><span>pro Einzelfahrlektion (45 Minuten) in Uzwil und Umgebung</span></div>
       <div class="stat fade"><b>CHF 345</b><span>5er-Abo Aktion, statt CHF 435</span></div>
-      <div class="stat fade"><b>CHF 139</b><span>für den ganzen VKU, 21. + 22. Dezember 2026</span></div>
+      <div class="stat fade"><b>CHF 139</b><span>für den ganzen VKU, <span data-vku="long">21. + 22. Dezember 2026</span></span></div>
     </div>
   </div>
 </section>
@@ -476,7 +480,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
       <h2 class="fade" style="margin-bottom:56px">Such dir aus<br>womit du startest</h2>
       <ul>
         <li class="fade"><h3>Fahrstunden</h3><div class="p">ab CHF 69 <small>pro Lektion im 5er-Abo</small></div><p>Auto, auf Wunsch mit Schaltung oder Automatik. Einzellektion (45 Minuten) CHF 87, Abos mit Preisvorteil. Fahrstunden in Uzwil und Umgebung, persönlich und verständlich erklärt.</p><a class="link" href="#preise">Zu den Preisen <svg class="arr"><use href="#arrow"/></svg></a></li>
-        <li class="fade"><h3>VKU</h3><div class="p">CHF 139 <small>für den Kurs</small></div><p>21. + 22. Dezember 2026. Zwei Kurstage, die du komplett besuchst.</p><a class="link" href="#vku">Zum VKU <svg class="arr"><use href="#arrow"/></svg></a></li>
+        <li class="fade"><h3>VKU</h3><div class="p">CHF 139 <small>für den Kurs</small></div><p><span data-vku="long">21. + 22. Dezember 2026</span>. Zwei Kurstage, die du komplett besuchst.</p><a class="link" href="#vku">Zum VKU <svg class="arr"><use href="#arrow"/></svg></a></li>
         <li class="fade"><h3>Motorradgrundkurs</h3><div class="p">CHF 500 <small>pro Grundkurs</small></div><p>Kategorie A, A1 und A35kW. Wähle deinen Starttermin im Kalender aus.</p><a class="link" href="#motorrad">Starttermin wählen <svg class="arr"><use href="#arrow"/></svg></a></li>
       </ul>
     </div>
@@ -493,7 +497,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
       <div class="st fade"><div class="n">01</div><h3>Nothelferkurs</h3><p>Für den ersten Lernfahrausweis brauchst du eine Bescheinigung. Der Nothelferausweis gilt nach dem Kurs sechs Jahre.</p><a class="link" href="https://www.sg.ch/verkehr/strassenverkehr/lernfahrausweise/nothelferkurs.html" target="_blank" rel="noopener">Infos zum Nothelferkurs <svg class="arr"><use href="#arrow"/></svg></a></div>
       <div class="st fade"><div class="n">02</div><h3>Sehtest</h3><p>Bei einer anerkannten Optikerin, einem Optiker oder bei der Augenärztin. Das Ergebnis wird direkt auf dem Gesuch eingetragen und gilt zwei Jahre.</p><a class="link" href="https://www.sg.ch/verkehr/strassenverkehr/lernfahrausweise/lernfahrausweis.html" target="_blank" rel="noopener">Infos zum Gesuch <svg class="arr"><use href="#arrow"/></svg></a></div>
       <div class="st fade"><div class="n">03</div><h3>Gesuch einreichen</h3><p>Persönlich beim Einwohneramt deiner Wohngemeinde oder beim Strassenverkehrsamt in St. Gallen. Frühestens einen Monat vor dem Mindestalter. Per E-Mail geht es nicht.</p><a class="link" href="https://www.sg.ch/verkehr/strassenverkehr/lernfahrausweise/lernfahrausweis.html" target="_blank" rel="noopener">Zum Lernfahrausweis <svg class="arr"><use href="#arrow"/></svg></a></div>
-      <div class="st fade"><div class="n">04</div><h3>VKU bei Peter</h3><p>Der Verkehrskundeunterricht dauert zwei Tage. Nächster Kurs: 21. + 22. Dezember 2026, CHF 139.–</p><a class="link" href="#vku">Zum VKU <svg class="arr"><use href="#arrow"/></svg></a></div>
+      <div class="st fade"><div class="n">04</div><h3>VKU bei Peter</h3><p>Der Verkehrskundeunterricht dauert zwei Tage. Nächster Kurs: <span data-vku="long">21. + 22. Dezember 2026</span>, CHF 139.–</p><a class="link" href="#vku">Zum VKU <svg class="arr"><use href="#arrow"/></svg></a></div>
       <div class="st fade"><div class="n">05</div><h3>Theorieprüfung</h3><p>Ohne Termin, du kommst mit deiner Zulassungskarte zu den Prüfungszeiten vorbei. Mit bestandener Prüfung erhältst du automatisch den Lernfahrausweis.</p><a class="link" href="https://www.sg.ch/verkehr/strassenverkehr/lernfahrausweise/theoriepruefung.html" target="_blank" rel="noopener">Prüfungszeiten ansehen <svg class="arr"><use href="#arrow"/></svg></a></div>
       <div class="st fade"><div class="n">06</div><h3>Fahrstunden und Prüfung</h3><p>Peter bereitet dich auf die praktische Prüfung vor. Die Anmeldung kann über die Fahrschule laufen.</p><a class="link" href="#preise">Fahrstunden und Abos <svg class="arr"><use href="#arrow"/></svg></a></div>
     </div>
@@ -578,9 +582,10 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
   <div class="in">
     <h2 class="fade">Dein VKU<br>in 2 Tagen</h2>
     <div class="rowitem fade"><span>01</span><div>Preis<small>für den ganzen Kurs</small></div><b>CHF 139</b></div>
-    <div class="rowitem fade"><span>02</span><div>Termine<small>Montag und Dienstag</small></div><b>21. + 22.12.2026</b></div>
+    <div class="rowitem fade"><span>02</span><div>Termine<small><span data-vku="days">Montag und Dienstag</span></small></div><b><span data-vku="num">21. + 22.12.2026</span></b></div>
     <div class="rowitem fade"><span>03</span><div>Umfang<small>immer beide Tage zusammen</small></div><b>2 Kurstage</b></div>
     <div class="rowitem fade"><span>04</span><div>Kurszeiten<small>bekommst du nach der Anmeldung</small></div><b>auf Anfrage</b></div>
+    <div class="rowitem fade" id="vkuMore" hidden><span>05</span><div>Weitere Termine<small id="vkuMoreList"></small></div><b></b></div>
     <a class="btn fade" href="https://tinyurl.com/VKU-Treffpoint-Uzwil" target="_blank" rel="noopener">VKU reservieren <svg class="arr"><use href="#arrow"/></svg></a>
     <p class="after fade">Der VKU dauert zwei Tage und muss immer vollständig besucht werden.</p>
   </div>
@@ -621,7 +626,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
       </article>
     </div>
     <div class="rowitem fade"><span>01</span><div>Einzelfahrlektion<small>45 Minuten</small></div><b>CHF 87.–</b></div>
-    <div class="rowitem fade"><span>02</span><div>VKU, ganzer Kurs<small>21. + 22.12.2026</small></div><b>CHF 139.–</b></div>
+    <div class="rowitem fade"><span>02</span><div>VKU, ganzer Kurs<small><span data-vku="num">21. + 22.12.2026</span></small></div><b>CHF 139.–</b></div>
     <div class="rowitem fade"><span>03</span><div>Versicherung</div><b>CHF 100.–</b></div>
     <div class="rowitem fade"><span>04</span><div>Motorradgrundkurs<small>Kategorie A / A1 / A35kW</small></div><b>CHF 500.–</b></div>
     <h3 class="fade" style="margin:64px 0 10px">Dazu kommt beim Kanton</h3>
@@ -739,6 +744,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
 <p style="opacity:.7;font-size:14px">Stand: November 2026. Hosting-Angaben werden mit dem Start der Seite ergänzt.</p>
 <button class="btn" data-close>Schliessen</button></dialog>
 
+<script src="vku-termine.js"></script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -860,6 +866,27 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
   document.querySelectorAll('[data-dlg]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();$(a.dataset.dlg).showModal()})});
   document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){b.closest('dialog').close()})});
 })();
+
+/* VKU-Termine automatisch */
+(function(){try{
+var T=(window.VKU_TERMINE||[]).slice().sort(function(a,b){return a.start<b.start?-1:1});
+var now=new Date(),td=now.getFullYear()+'-'+('0'+(now.getMonth()+1)).slice(-2)+'-'+('0'+now.getDate()).slice(-2);
+if(window.VKU_HEUTE)td=window.VKU_HEUTE;
+var up=T.filter(function(t){return t.end>=td});
+var M=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],D=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+function P(x){var a=x.split('-');return new Date(+a[0],+a[1]-1,+a[2])}
+function f(t){var a=P(t.start),b=P(t.end),same=t.start===t.end;
+ var two=a.getMonth()===b.getMonth();
+ return {long:same?a.getDate()+'. '+M[a.getMonth()]+' '+a.getFullYear():(two?a.getDate()+'. + '+b.getDate()+'. '+M[b.getMonth()]+' '+b.getFullYear():a.getDate()+'. '+M[a.getMonth()]+' + '+b.getDate()+'. '+M[b.getMonth()]+' '+b.getFullYear()),
+ short:same?a.getDate()+'.'+(a.getMonth()+1)+'.':a.getDate()+'. + '+b.getDate()+'.'+(b.getMonth()+1)+'.',
+ num:same?a.getDate()+'.'+(a.getMonth()+1)+'.'+a.getFullYear():a.getDate()+'. + '+b.getDate()+'.'+(b.getMonth()+1)+'.'+b.getFullYear(),
+ days:same?D[a.getDay()]:D[a.getDay()]+' und '+D[b.getDay()]}}
+var fb={long:'Termine auf Anfrage',short:'auf Anfrage',num:'auf Anfrage',days:'nach Absprache'};
+var n=up.length?f(up[0]):fb;
+document.querySelectorAll('[data-vku]').forEach(function(e){e.textContent=n[e.getAttribute('data-vku')]});
+var st=document.getElementById('vkuSticker');if(st&&!up.length)st.hidden=true;
+if(up.length>1){document.getElementById('vkuMoreList').textContent=up.slice(1,4).map(function(t){return f(t).num}).join(' · ');document.getElementById('vkuMore').hidden=false}
+}catch(e){}})();
 </script>
 </body>
 </html>
