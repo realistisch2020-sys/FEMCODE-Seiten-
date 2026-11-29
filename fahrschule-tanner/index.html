@@ -233,6 +233,23 @@ dialog{max-height:86svh;overflow:auto}
 dialog h3{font-size:20px;margin:20px 0 6px;letter-spacing:0}
 dialog ul{margin:0 0 14px 20px;font-size:16px}
 
+/* Absagebedingungen */
+.terms{margin-top:40px;max-width:880px}
+.terms h3{margin-bottom:16px}
+.tg{display:grid;gap:14px}
+.t{border:1.5px solid var(--gold-d);border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:4px}
+.t b{font-family:var(--head);font-weight:400;font-size:34px;line-height:1.1;color:var(--gold-d)}
+.t span{font-size:16px}
+@media(min-width:760px){.tg{grid-template-columns:repeat(3,1fr)}}
+.copy .addr{font-size:9.5px;opacity:.75;letter-spacing:.1em}
+
+/* Cookie-Hinweis */
+.ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:70;max-width:520px;background:#0a0d10;color:#fff;border:1px solid rgba(235,184,144,.4);border-radius:18px;padding:18px 20px;display:none;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 18px 50px -18px rgba(0,0,0,.6)}
+.ck.show{display:flex}
+.ck p{font-size:14px;line-height:1.5;flex:1 1 220px;max-width:none}
+.ck a{text-decoration:underline;text-underline-offset:3px;color:var(--gold-l)}
+.ck button{background:var(--gold);border:0;color:#0a0d10;font-family:var(--head);font-size:16px;padding:10px 18px;border-radius:12px;cursor:pointer}
+
 /* Auto-Zitat */
 .drive{display:grid;gap:40px;align-items:center}
 .drive blockquote{font-family:var(--head);font-size:clamp(34px,6vw,70px);line-height:1.04;font-weight:300;letter-spacing:-.015em;max-width:12em}
@@ -373,7 +390,7 @@ dialog p{margin-bottom:14px;font-size:16px}
     <div>
       <h2 class="fade" style="margin-bottom:56px">Such dir aus<br>womit du startest</h2>
       <ul>
-        <li class="fade"><h3>Fahrstunden</h3><div class="p">ab CHF 69 <small>pro Lektion im 5er-Abo</small></div><p>Auto. Einzellektion (45 Minuten) CHF 87, Abos mit Preisvorteil. Fahrstunden in Uzwil und Umgebung, persönlich und verständlich erklärt.</p><a class="link" href="#preise">Zu den Preisen <svg class="arr"><use href="#arrow"/></svg></a></li>
+        <li class="fade"><h3>Fahrstunden</h3><div class="p">ab CHF 69 <small>pro Lektion im 5er-Abo</small></div><p>Auto, auf Wunsch mit Schaltung oder Automatik. Einzellektion (45 Minuten) CHF 87, Abos mit Preisvorteil. Fahrstunden in Uzwil und Umgebung, persönlich und verständlich erklärt.</p><a class="link" href="#preise">Zu den Preisen <svg class="arr"><use href="#arrow"/></svg></a></li>
         <li class="fade"><h3>VKU</h3><div class="p">CHF 139 <small>für den Kurs</small></div><p>21. + 22. Dezember 2026. Zwei Kurstage, die du komplett besuchst.</p><a class="link" href="#vku">Zum VKU <svg class="arr"><use href="#arrow"/></svg></a></li>
         <li class="fade"><h3>Motorradgrundkurs</h3><div class="p">CHF 500 <small>pro Grundkurs</small></div><p>Kategorie A, A1 und A35kW. Wähle deinen Starttermin im Kalender aus.</p><a class="link" href="#motorrad">Starttermin wählen <svg class="arr"><use href="#arrow"/></svg></a></li>
       </ul>
@@ -516,6 +533,8 @@ dialog p{margin-bottom:14px;font-size:16px}
     <details class="fade"><summary>Brauche ich einen Nothelferkurs?</summary><p>Ja, für den ersten Lernfahrausweis der Kategorien A, A1, B oder B1 musst du eine Bescheinigung über einen Nothelferkurs beilegen. Wer schon einen Führerausweis dieser Kategorien hat, ist befreit.</p></details>
     <details class="fade"><summary>Muss ich mich für die Theorieprüfung anmelden?</summary><p>Nein. Im Kanton St. Gallen läuft die Theorieprüfung nach dem «open door»-Prinzip. Du kommst ohne Voranmeldung zu den Prüfungszeiten vorbei und bringst deine Zulassungskarte mit. <a href="https://www.sg.ch/verkehr/strassenverkehr/lernfahrausweise/theoriepruefung.html" target="_blank" rel="noopener">Prüfungszeiten</a></p></details>
     <details class="fade"><summary>Was ändert sich 2027 beim VKU?</summary><p>Ab 1. Januar 2027 ist der VKU Pflicht, bevor du dich zur Theorieprüfung anmelden darfst. Wer die Theorie bis Ende Dezember 2026 besteht, ist von den Änderungen nicht betroffen. <a href="https://www.sg.ch/verkehr/strassenverkehr/lernfahrausweise/theoriepruefung/neuerungen-fahrausbildung-2027.html" target="_blank" rel="noopener">Details beim Kanton</a></p></details>
+    <details class="fade"><summary>Schalt- oder Automatikfahrzeug?</summary><p>Beides ist möglich. Sag Peter bei der Anfrage, womit du fahren möchtest.</p></details>
+    <details class="fade"><summary>Was gilt, wenn ich eine Fahrstunde absagen muss?</summary><p>Bis 24 Stunden vor der Fahrstunde kannst du kostenlos absagen oder verschieben. Bei späterer Absage oder wenn du nicht erscheinst, wird die Lektion verrechnet. Schreib Peter dafür einfach auf WhatsApp.</p></details>
     <details class="fade"><summary>Wie bezahle ich?</summary><p>Du kannst bequem per TWINT bezahlen. Den Zahlungslink schickt dir Peter auf Anfrage per WhatsApp.</p></details>
     <details class="fade"><summary>Wie reserviere ich eine Fahrstunde?</summary><p>Wähle unten im Formular dein Angebot, trag deine Angaben ein und schick die Anfrage per WhatsApp ab. Peter meldet sich bei dir. <a href="#reservieren">Zum Formular</a></p></details>
   </div>
@@ -546,6 +565,14 @@ dialog p{margin-bottom:14px;font-size:16px}
       <div class="err" id="err" role="alert"></div>
       <a class="btn wa" id="send" href="https://wa.me/41786594545" target="_blank" rel="noopener">Anfrage per WhatsApp senden <svg class="arr" style="color:#0a0d10"><use href="#arrow"/></svg></a>
     </form>
+    <div class="terms fade">
+      <h3>Absage und Verschiebung</h3>
+      <div class="tg">
+        <div class="t"><b>24 h</b><span>vorher kostenlos absagen oder verschieben</span></div>
+        <div class="t"><b>Später</b><span>oder ohne Absage: Die Lektion wird verrechnet</span></div>
+        <div class="t"><b>WhatsApp</b><span>Absagen und Verschiebungen am einfachsten per Nachricht an Peter</span></div>
+      </div>
+    </div>
     <p class="hint fade">Deine Anfrage ist noch keine bestätigte Buchung, Peter meldet sich bei dir. Deine Daten werden nicht auf der Website gespeichert, sondern nur in der WhatsApp-Nachricht.</p>
   </div>
 </section>
@@ -580,23 +607,26 @@ dialog p{margin-bottom:14px;font-size:16px}
       <a class="r" href="#" data-dlg="datenschutz">Datenschutz <svg class="arr"><use href="#arrow"/></svg></a>
     </div>
     <div class="flogo"><img src="img/logo-nav.png" alt="Fahrschule Tanner"></div>
-    <div class="copy">© 2026 Fahrschule Tanner · Uzwil und Umgebung</div>
+    <div class="copy">© 2026 Fahrschule Tanner · Uzwil und Umgebung<br><span class="addr">Peter Tanner · Brübach 13 · 9245 Sonnental</span></div>
   </div>
 </footer>
 
+<div class="ck" id="ck" role="region" aria-label="Hinweis zu Cookies"><p>Diese Seite verwendet keine Cookies und kein Tracking. <a href="#" data-dlg="datenschutz">Mehr im Datenschutz</a></p><button type="button" id="ckOk">Verstanden</button></div>
+
 <dialog id="impressum"><h2>Impressum</h2>
-<h3>Betreiber</h3><p>Fahrschule Tanner<br>Peter Tanner, Fahrlehrer<br>Strasse, PLZ und Ort: wird noch ergänzt<br>UID: wird noch ergänzt</p>
+<h3>Betreiber</h3><p>Fahrschule Tanner<br>Peter Tanner, Fahrlehrer<br>Brübach 13<br>9245 Sonnental<br>UID: wird noch ergänzt</p>
 <h3>Kontakt</h3><p>Telefon und WhatsApp: +41 78 659 45 45<br>E-Mail: info@tannerdrive.ch</p>
 <h3>Haftungsausschluss</h3><p>Die Angaben auf dieser Seite wurden sorgfältig zusammengestellt. Für Richtigkeit und Aktualität, vor allem bei Angaben und Gebühren des Strassenverkehrsamts, wird keine Gewähr übernommen. Massgebend sind die Informationen des Strassenverkehrs- und Schifffahrtsamts des Kantons St. Gallen. Für Inhalte verlinkter Seiten sind deren Betreiber verantwortlich.</p>
 <button class="btn" data-close>Schliessen</button></dialog>
 <dialog id="datenschutz"><h2>Datenschutz</h2>
-<h3>Verantwortlich</h3><p>Peter Tanner, Fahrschule Tanner, Uzwil. Kontakt: info@tannerdrive.ch</p>
+<h3>Verantwortlich</h3><p>Peter Tanner, Fahrschule Tanner, Brübach 13, 9245 Sonnental. Kontakt: info@tannerdrive.ch</p>
 <h3>Was beim Besuch passiert</h3><p>Beim Aufruf dieser Seite verarbeitet der Hosting-Anbieter technisch notwendige Daten wie IP-Adresse, Zeitpunkt und Browsertyp. Diese Seite setzt keine Cookies, kein Tracking und keine Analyse-Werkzeuge ein. Die Schriften werden von dieser Seite selbst ausgeliefert und nicht von Google geladen.</p>
+<h3>Cookies</h3><p>Diese Seite verwendet keine Cookies. Wenn du den Hinweis am unteren Rand mit «Verstanden» schliesst, merkt sich dein Browser das im lokalen Speicher, damit der Hinweis nicht bei jedem Besuch erscheint. Es werden keine Daten an uns oder Dritte übermittelt. Du kannst diesen Eintrag jederzeit in deinen Browser-Einstellungen löschen.</p>
 <h3>Reservierung und Kontakt</h3><p>Das Formular speichert nichts auf dieser Seite. Mit dem Absenden öffnet sich WhatsApp mit deiner vorbereiteten Nachricht. Erst wenn du sie in WhatsApp abschickst, erhält Peter deine Angaben (Name, Telefonnummer, Wunschtermin, Nachricht). Dabei gelten die Datenschutzbestimmungen von WhatsApp. Peter verwendet deine Angaben nur, um deine Anfrage zu beantworten und die Fahrstunden zu organisieren.</p>
 <h3>Bezahlung</h3><p>Zahlungen laufen über TWINT. Den Zahlungslink schickt dir Peter per WhatsApp. Diese Seite verarbeitet keine Zahlungsdaten.</p>
 <h3>Externe Links</h3><p>Diese Seite verlinkt auf Seiten des Kantons St. Gallen, von ch.ch und auf WhatsApp. Für deren Datenbearbeitung sind die jeweiligen Betreiber verantwortlich.</p>
 <h3>Deine Rechte</h3><p>Du kannst jederzeit Auskunft über deine Daten verlangen sowie deren Berichtigung oder Löschung. Schreib dazu an info@tannerdrive.ch.</p>
-<p style="opacity:.7;font-size:14px">Stand: November 2026. Adresse des Betreibers und Hosting-Angaben werden mit dem Start der Seite ergänzt.</p>
+<p style="opacity:.7;font-size:14px">Stand: November 2026. Hosting-Angaben werden mit dem Start der Seite ergänzt.</p>
 <button class="btn" data-close>Schliessen</button></dialog>
 
 <script>
@@ -705,6 +735,10 @@ dialog p{margin-bottom:14px;font-size:16px}
   $('form').addEventListener('submit',function(e){e.preventDefault()});
   document.querySelectorAll('[data-offer]').forEach(function(a){a.addEventListener('click',function(){st.offer=a.getAttribute('data-offer');render()})});
   render();
+
+  /* Cookie-Hinweis */
+  try{ if(!localStorage.getItem('ck-ok')){ setTimeout(function(){$('ck').classList.add('show')},1200) } }catch(e){ $('ck').classList.add('show') }
+  $('ckOk').addEventListener('click',function(){ $('ck').classList.remove('show'); try{localStorage.setItem('ck-ok','1')}catch(e){} });
 
   /* Impressum und Datenschutz */
   document.querySelectorAll('[data-dlg]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();$(a.dataset.dlg).showModal()})});
