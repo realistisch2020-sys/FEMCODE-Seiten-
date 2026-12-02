@@ -100,6 +100,7 @@ h2::before{content:"";display:block;width:58px;height:1.5px;background:var(--gol
 .stat{border:1.5px solid rgba(235,184,144,.7);border-radius:8px;padding:34px 30px}
 .stat b{display:block;font-family:var(--head);font-weight:300;font-size:clamp(46px,7vw,72px);line-height:1;margin-bottom:12px;color:var(--gold-l)}
 .stat span{font-size:17px}
+.stat .sico{display:block;margin-bottom:14px}
 .statement h2{font-weight:300;max-width:12em;margin-bottom:20px}
 .statement .lead{font-size:20px;max-width:30em;opacity:.9}
 
@@ -311,7 +312,7 @@ dialog p{margin-bottom:14px;font-size:16px}
 
 @media(min-width:900px){
   .intro .two{grid-template-columns:1fr 1fr;gap:60px}
-  .stats{grid-template-columns:repeat(3,1fr)}
+  .stats{grid-template-columns:repeat(4,1fr)}
   .adv ul{grid-template-columns:repeat(3,1fr);gap:40px}
   .adv{grid-template-columns:34px 1fr}
   .peter{grid-template-columns:340px 1fr;gap:80px;align-items:center}
@@ -491,6 +492,7 @@ header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:
       <div class="stat fade"><b>CHF 87</b><span>pro Einzelfahrlektion (45 Minuten) in Uzwil und Umgebung</span></div>
       <div class="stat hot fade"><b>CHF 345</b><span>Aktion: die ersten 5 Fahrlektionen, statt CHF 435</span></div>
       <div class="stat fade"><b>CHF 129</b><span>für den ganzen VKU, <span data-vku="long">21. + 22. Dezember 2026</span></span></div>
+      <div class="stat fade"><svg class="sico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#ebb890" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15 10" stroke-linecap="round"/></svg><b>CHF 100</b><span>einmalig für die Versicherung, kommt zu den Fahrlektionen dazu</span></div>
     </div>
   </div>
 </section>
